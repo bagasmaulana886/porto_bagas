@@ -40,7 +40,8 @@ const PROJECT_DETAILS = {
     solution:
       "Membangun sistem akun terisolasi per pengguna dengan riwayat penyakit (Maag/GERD, Hipertensi, Diabetes, dan lainnya), kalkulator skor pola hidup (asupan makanan, aktivitas, hidrasi, tidur, stres, IMT), visualisasi grafik SVG interaktif (Donut, Radar 5 Pilar, Batang, dan Area Chart), serta halaman konsultasi dengan ringkasan kondisi siap cetak.",
     tech: ["HTML5", "CSS3", "JavaScript", "SVG Charts", "LocalStorage"],
-    repoUrl: "https://github.com/bagasmaulana886/nadisehat"
+    repoUrl: "https://github.com/bagasmaulana886/nadisehat",
+    liveUrl: "https://nadisehat.vercel.app"
   }
 };
 
