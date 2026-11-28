@@ -8,7 +8,8 @@ const PROJECT_DETAILS = {
     solution:
       "Merancang skema basis data relasional (events, categories, partners, transactions) beserta alur pengguna dari halaman katalog, detail acara, checkout, hingga halaman My Ticket, ditambah panel admin untuk CRUD event, kategori, partner, dan rekap transaksi.",
     tech: ["PHP 8.3", "Laravel 13", "Blade", "HTML/CSS", "SQL"],
-    repoUrl: "https://github.com/bagasmaulana886/24.12.3172_AmikomEvent"
+    repoUrl: "https://github.com/bagasmaulana886/24.12.3172_AmikomEvent",
+    liveUrl: "https://amikom-event-hub-inky.vercel.app"
   },
   sembakoku: {
     category: "02 / Web App • Laravel",
