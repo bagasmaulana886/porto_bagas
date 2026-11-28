@@ -18,7 +18,8 @@ const PROJECT_DETAILS = {
     solution:
       "Membangun alur kasir (POS) lengkap dengan checkout dan cetak struk transaksi, pemantauan batas stok minimum beserta riwayat pergerakan stok (restock & penjualan), dashboard ringkasan, serta ekspor data produk dan laporan penjualan ke format CSV.",
     tech: ["PHP 8.3", "Laravel 13", "Blade", "JavaScript", "CSS", "SQL"],
-    repoUrl: "https://github.com/bagasmaulana886/sembakoku"
+    repoUrl: "https://github.com/bagasmaulana886/sembakoku",
+    liveUrl: "https://sembakoku.vercel.app"
   },
   sawitnusa: {
     category: "03 / UI/UX Design • Figma",
@@ -179,6 +180,16 @@ document.addEventListener("DOMContentLoaded", () => {
       techContainer.appendChild(span);
     });
 
+    const modalLiveBtn = document.getElementById("modalLiveBtn");
+    if (modalLiveBtn) {
+      if (data.liveUrl) {
+        modalLiveBtn.href = data.liveUrl;
+        modalLiveBtn.hidden = false;
+      } else {
+        modalLiveBtn.hidden = true;
+      }
+    }
+
     const modalRepoBtn = document.getElementById("modalRepoBtn");
     if (modalRepoBtn) {
       if (data.repoUrl) {
@@ -188,6 +199,10 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         modalRepoBtn.hidden = true;
       }
+    }
+
+    if (modalContactBtn) {
+      modalContactBtn.className = data.liveUrl ? "btn btn-outline" : "btn btn-primary";
     }
 
     modal.classList.add("open");
