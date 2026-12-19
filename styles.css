@@ -229,9 +229,9 @@ img, svg {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 340px 1fr;
-  gap: 4rem;
-  align-items: start;
+  grid-template-columns: clamp(17rem, 26vw, 20rem) minmax(0, 1fr);
+  gap: clamp(2.5rem, 5vw, 4rem);
+  align-items: center;
 }
 
 .hero-portrait-col {
@@ -249,7 +249,8 @@ img, svg {
 
 .hero-cutout {
   width: 100%;
-  max-width: 315px;
+  max-width: clamp(16rem, 22vw, 18rem);
+  aspect-ratio: 680 / 964;
   height: auto;
   filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.14));
 }
@@ -263,10 +264,6 @@ img, svg {
   justify-content: space-between;
   align-items: center;
   padding-top: 0.7rem;
-}
-
-.hero-content {
-  padding-top: 1.25rem;
 }
 
 .eyebrow {
@@ -898,8 +895,21 @@ img, svg {
     grid-template-columns: 1fr;
   }
 
+  .hero-grid {
+    gap: 1.5rem;
+  }
+
+  .hero-portrait-col {
+    width: min(100%, 18rem);
+    justify-self: center;
+  }
+
   .hero-cutout {
-    max-width: 240px;
+    max-width: clamp(10rem, 46vw, 13rem);
+  }
+
+  .portrait-caption .mono {
+    font-size: 0.7rem;
   }
 
   .hero {
