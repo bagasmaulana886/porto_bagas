@@ -71,13 +71,14 @@ const PROJECT_DETAILS = {
     "category": "07 / Web App • Laravel",
     "title": "SawitNusa — Manajemen Kebun",
     "description": "Aplikasi Laravel untuk tim kebun dengan akun per anggota, undangan tim, pencatatan panen, tiket angkutan, dan laporan CSV.",
-    "solution": "Pemilik kebun membagikan kode undangan kepada anggota. Laravel memisahkan data tiap kebun, menghitung tonase, menyimpan tiket, dan mengelola tugas tim. Versi lokal memakai SQLite. Login online menunggu koneksi database.",
+    "solution": "Pemilik kebun membagikan kode undangan kepada anggota. Laravel memisahkan data tiap kebun, menghitung tonase, menyimpan tiket, dan mengelola tugas tim. Data tim disimpan di PostgreSQL Neon.",
     "tech": [
       "Laravel 12",
       "Blade",
       "JavaScript",
-      "SQLite"
+      "PostgreSQL"
     ],
+    "liveUrl": "https://sawitnusa-bagas.vercel.app",
     "repoUrl": "https://github.com/bagasmaulana886/sawitnusa"
   }
 };
