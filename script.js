@@ -66,6 +66,19 @@ const PROJECT_DETAILS = {
     tech: ["Laravel 12", "Blade", "SQLite", "JavaScript"],
     repoUrl: "https://github.com/bagasmaulana886/wfh-auto-group",
     liveUrl: "https://wfh-auto-group.vercel.app"
+  },
+  "sawitnusa-laravel": {
+    "category": "07 / Web App • Laravel",
+    "title": "SawitNusa — Manajemen Kebun",
+    "description": "Aplikasi Laravel untuk tim kebun dengan akun per anggota, undangan tim, pencatatan panen, tiket angkutan, dan laporan CSV.",
+    "solution": "Pemilik kebun membagikan kode undangan kepada anggota. Laravel memisahkan data tiap kebun, menghitung tonase, menyimpan tiket, dan mengelola tugas tim. Versi lokal memakai SQLite. Login online menunggu koneksi database.",
+    "tech": [
+      "Laravel 12",
+      "Blade",
+      "JavaScript",
+      "SQLite"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/sawitnusa"
   }
 };
 
