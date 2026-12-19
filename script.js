@@ -78,7 +78,7 @@ const PROJECT_DETAILS = {
       "JavaScript",
       "PostgreSQL"
     ],
-    "liveUrl": "https://sawitnusa-bagas.vercel.app",
+    "liveUrl": "https://sawitnusa-bagas.vercel.app/demo",
     "repoUrl": "https://github.com/bagasmaulana886/sawitnusa"
   }
 };
