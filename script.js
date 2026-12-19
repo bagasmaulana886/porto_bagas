@@ -28,7 +28,7 @@ const PROJECT_DETAILS = {
     description:
       "Perancangan UI/UX dan design system modular di Figma untuk platform manajemen perkebunan kelapa sawit berkelanjutan, terdiri dari halaman Design System & Components, Web Dashboard, serta Mobile App.",
     solution:
-      "Prototipe web menghubungkan grafik tujuh hari, detail blok, pencatatan panen, riwayat, dan tugas lapangan dengan data contoh. Di Figma, saya menyusun token warna semantik agroteknologi (Deep Palm, Emerald Core, Harvest Gold), tipografi Plus Jakarta Sans, serta komponen UI modular (BrandLogo, Button, StatusBadge, NavItem, dan KpiCard) untuk kebutuhan pemantauan panen TBS, rendemen CPO, dan status sertifikasi ISPO/RSPO.",
+      "Dashboard produksi dan beranda mandor menghubungkan pencarian blok, perhitungan tonase, tiket PKS, armada, tugas, dan ekspor CSV. Prototipe memakai data simulasi yang tersimpan di browser. Di Figma, saya menyusun token warna semantik agroteknologi (Deep Palm, Emerald Core, Harvest Gold), tipografi Plus Jakarta Sans, serta komponen UI modular (BrandLogo, Button, StatusBadge, NavItem, dan KpiCard) untuk kebutuhan pemantauan panen TBS, rendemen CPO, dan status sertifikasi ISPO/RSPO.",
     tech: ["Figma", "Design System", "HTML", "CSS", "JavaScript"],
     repoUrl: "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
     repoLabel: "Lihat di Figma ↗",
