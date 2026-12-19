@@ -31,7 +31,7 @@ const PROJECT_DETAILS = {
       "Dashboard produksi dan beranda mandor menghubungkan pencarian blok, perhitungan tonase, tiket PKS, armada, tugas, dan ekspor CSV. Prototipe memakai data simulasi yang tersimpan di browser. Di Figma, saya menyusun token warna semantik agroteknologi (Deep Palm, Emerald Core, Harvest Gold), tipografi Plus Jakarta Sans, serta komponen UI modular (BrandLogo, Button, StatusBadge, NavItem, dan KpiCard) untuk kebutuhan pemantauan panen TBS, rendemen CPO, dan status sertifikasi ISPO/RSPO.",
     tech: ["Figma", "Design System", "HTML", "CSS", "JavaScript"],
     repoUrl: "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
-    repoLabel: "Lihat di Figma ↗",
+    repoLabel: "Lihat di Figma",
     liveUrl: "sawitnusa.html"
   },
   nadisehat: {
@@ -233,7 +233,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (modalRepoBtn) {
       if (data.repoUrl) {
         modalRepoBtn.href = data.repoUrl;
-        modalRepoBtn.textContent = data.repoLabel || "Lihat di GitHub \u2197";
+        modalRepoBtn.textContent = data.repoLabel || "Lihat di GitHub";
         modalRepoBtn.hidden = false;
       } else {
         modalRepoBtn.hidden = true;
