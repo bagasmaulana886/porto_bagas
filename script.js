@@ -43,6 +43,28 @@ const PROJECT_DETAILS = {
     tech: ["HTML5", "CSS3", "JavaScript", "SVG Charts", "LocalStorage"],
     repoUrl: "https://github.com/bagasmaulana886/nadisehat",
     liveUrl: "https://nadisehat.vercel.app"
+  },
+  "kalis-donuts": {
+    category: "05 / Web App • Kuliner",
+    title: "Kalis Donuts — Katalog Menu",
+    description:
+      "Pengunjung bisa menjelajahi varian donat, bomboloni, dan bagel, memilih paket perayaan, lalu mencari gerai dan tautan pemesanan.",
+    solution:
+      "Mengelompokkan menu berdasarkan jenis produk dan menampilkan foto tiap varian. Admin dapat memperbarui menu dan tautan pemesanan melalui dashboard.",
+    tech: ["Laravel 12", "Blade", "SQLite", "JavaScript"],
+    repoUrl: "https://github.com/bagasmaulana886/kalis-donuts",
+    liveUrl: "https://kalis-donuts.vercel.app"
+  },
+  "wfh-auto-group": {
+    category: "06 / Web App • Otomotif",
+    title: "WFH Auto Group — Katalog Mobil Bekas",
+    description:
+      "Calon pembeli bisa mencari mobil berdasarkan merek, mengurutkan stok menurut harga, dan membandingkan tahun, jarak tempuh, serta transmisi.",
+    solution:
+      "Menampilkan spesifikasi utama pada kartu mobil, lalu menyediakan galeri foto dan kontak penjual di halaman detail. Admin dapat mengelola stok dan foto kendaraan.",
+    tech: ["Laravel 12", "Blade", "SQLite", "JavaScript"],
+    repoUrl: "https://github.com/bagasmaulana886/wfh-auto-group",
+    liveUrl: "https://wfh-auto-group.vercel.app"
   }
 };
 
