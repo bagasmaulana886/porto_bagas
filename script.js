@@ -20,7 +20,7 @@ const PROJECT_DETAILS = {
       "Membangun alur kasir (POS) lengkap dengan checkout dan cetak struk transaksi, pemantauan batas stok minimum beserta riwayat pergerakan stok (restock & penjualan), dashboard ringkasan, serta ekspor data produk dan laporan penjualan ke format CSV.",
     tech: ["PHP 8.3", "Laravel 13", "Blade", "JavaScript", "CSS", "SQL"],
     repoUrl: "https://github.com/bagasmaulana886/sembakoku",
-    liveUrl: "https://sembakoku.vercel.app"
+    liveUrl: "https://sembakoku.vercel.app/demo"
   },
   sawitnusa: {
     category: "03 / UI/UX Design • Figma",
