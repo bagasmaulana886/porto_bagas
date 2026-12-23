@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bagas Maulana — Mahasiswa Universitas AMIKOM Yogyakarta</title>
+  <title>Bagas Maulana | Web Developer · Portofolio Magang</title>
   <meta
     name="description"
     content="Portofolio Bagas Maulana, mahasiswa Sistem Informasi Universitas AMIKOM Yogyakarta yang berfokus pada pengembangan web dan perancangan sistem."
@@ -25,8 +25,8 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
-        <a href="#tentang" class="nav-link">Tentang</a>
-        <a href="#karya" class="nav-link">Karya</a>
+        <a href="#karya" class="nav-link">Proyek</a>
+        <a href="#tentang" class="nav-link">Keahlian</a>
         <a href="#pendidikan" class="nav-link">Pendidikan</a>
         <a href="#kontak" class="nav-link">Kontak</a>
       </nav>
@@ -48,7 +48,6 @@
           </svg>
         </button>
 
-        <a href="#kontak" class="btn btn-sm btn-primary nav-cta">Kontak</a>
 
         <button
           class="icon-btn menu-toggle"
@@ -68,363 +67,176 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero" id="beranda">
       <div class="container hero-grid">
-        <!-- Top-Left Cutout Portrait (Transparent Background) -->
-        <div class="hero-portrait-col reveal">
-          <div class="portrait-stage">
-            <img
-              src="assets/bagas-profil.png"
-              alt="Bagas Maulana — Mahasiswa Universitas AMIKOM Yogyakarta"
-              class="hero-cutout"
-            />
-          </div>
-          <div class="portrait-caption">
-            <span class="mono">BAGAS MAULANA</span>
-            <span class="mono muted">YOGYAKARTA, ID</span>
-          </div>
-        </div>
-
-        <!-- Hero Editorial Intro -->
-        <div class="hero-content reveal">
-          <p class="eyebrow">Universitas AMIKOM Yogyakarta</p>
-
-          <h1 class="hero-title">
-            Mahasiswa Sistem Informasi &amp; <span class="serif-italic">Web Developer</span>.
-          </h1>
-
-          <p class="hero-lead">
-            Saya <strong>Bagas Maulana</strong>. Saya merancang dan membangun aplikasi web yang rapi, responsif, dan mudah digunakan—menggabungkan analisis sistem informasi dengan perhatian terhadap detail antarmuka.
-          </p>
-
+        <div class="hero-content">
+          <p class="eyebrow">Terbuka untuk magang</p>
+          <h1 class="hero-title">Bagas Maulana<br><span class="serif-italic">Web Developer</span></h1>
+          <p class="hero-lead">Saya mahasiswa Sistem Informasi di Universitas AMIKOM Yogyakarta. Saya membangun aplikasi web dengan Laravel dan JavaScript, dari kasir toko keluarga hingga pencatatan panen untuk tim kebun.</p>
           <div class="hero-cta">
-            <a href="#karya" class="btn btn-primary">Lihat Karya Pilihan</a>
-            <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+            <a href="#karya" class="btn btn-primary">Lihat proyek</a>
+            <a href="https://github.com/bagasmaulana886" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
           </div>
-
-          <dl class="hero-meta">
-            <div>
-              <dt>Program Studi</dt>
-              <dd>Sistem Informasi — AMIKOM</dd>
-            </div>
-            <div>
-              <dt>Fokus</dt>
-              <dd>Frontend &amp; UI Engineering</dd>
-            </div>
-            <div>
-              <dt>Ketersediaan</dt>
-              <dd>Terbuka untuk Magang</dd>
-            </div>
-          </dl>
+        </div>
+        <div class="portrait-stage">
+          <img src="assets/bagas-profil.png" alt="Bagas Maulana" class="hero-cutout" width="680" height="964" fetchpriority="high">
         </div>
       </div>
     </section>
-
-    <!-- About & Capabilities Section -->
-    <section class="section bordered-section" id="tentang">
-      <div class="container split-layout">
-        <div class="section-label reveal">
-          <span class="mono">01</span>
-          <h2>Tentang &amp; Keahlian</h2>
-        </div>
-
-        <div class="about-body">
-          <div class="editorial-copy reveal">
-            <p class="lead-paragraph">
-              Sebagai mahasiswa di Universitas AMIKOM Yogyakarta, saya terbiasa memecahkan masalah teknis dari sisi antarmuka maupun logika sistem agar produk digital terasa ringan dan jelas bagi penggunanya.
-            </p>
-            <p>
-              Saya menikmati proses menerjemahkan ide atau desain mentah menjadi kode HTML, CSS, dan JavaScript yang terstruktur, serta mengembangkan aplikasi dinamis menggunakan ekosistem modern seperti React, Node.js, dan Laravel.
-            </p>
-          </div>
-
-          <div class="capability-table reveal">
-            <div class="cap-row">
-              <h3>Frontend</h3>
-              <p>HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, Aksesibilitas Web</p>
-            </div>
-            <div class="cap-row">
-              <h3>Backend &amp; Data</h3>
-              <p>Node.js, PHP, Laravel, MySQL, Perancangan REST API</p>
-            </div>
-            <div class="cap-row">
-              <h3>Desain &amp; Alur Kerja</h3>
-              <p>Figma, Wireframing, Design System, Git &amp; GitHub, VS Code</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Selected Works Section -->
     <section class="section bordered-section" id="karya">
       <div class="container">
-        <div class="works-header reveal">
+        <div class="works-header">
           <div class="section-label">
-            <span class="mono">02</span>
-            <h2>Karya Pilihan</h2>
+            <h2>Proyek pilihan</h2>
           </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek">
+          <div class="filter-bar" role="group" aria-label="Filter kategori proyek">
             <button class="filter-btn active" data-filter="all" type="button">Semua</button>
-            <button class="filter-btn" data-filter="webapp" type="button">Web App</button>
+            <button class="filter-btn" data-filter="webapp" type="button">Aplikasi web</button>
             <button class="filter-btn" data-filter="uiux" type="button">UI/UX</button>
-            <button class="filter-btn" data-filter="kampus" type="button">Proyek Kampus</button>
+            <button class="filter-btn" data-filter="kampus" type="button">Kampus</button>
           </div>
         </div>
 
         <div class="works-grid" id="projectsGrid">
-          <article class="work-card reveal" data-category="webapp kampus">
-            <div class="work-top">
-              <span class="mono">01 / WEB APP &bull; KAMPUS</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card featured" id="project-sawitnusa-laravel" data-category="webapp">
+            <img class="preview" src="assets/sawitnusa-bagas.jpg" alt="Dashboard SawitNusa" width="922" height="533" />
+            <div class="work-content">
+              <h3>SawitNusa <span>Manajemen kebun</span></h3>
+              <p>Pemilik mengundang anggota dengan kode kebun. Satu tim bisa mencatat panen, mencetak tiket, dan memantau tugas bersama.</p>
             </div>
-            <h3>AmikomEvent &mdash; Portal Event &amp; Tiket</h3>
-            <p>
-              Platform web event kampus dan pemesanan tiket (workshop, hackathon, konser) dengan halaman detail, checkout, e-ticket, serta panel admin untuk event, kategori, partner, dan transaksi.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Laravel 13 &bull; PHP 8.3 &bull; Blade</span>
+              <span class="work-stack">Laravel · PostgreSQL · Neon</span>
               <div class="work-links">
-                <a
-                  href="https://amikom-event-hub-inky.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/24.12.3172_AmikomEvent"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="amikom-event" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://sawitnusa-bagas.vercel.app/demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/sawitnusa" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="sawitnusa-laravel" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="webapp">
-            <div class="work-top">
-              <span class="mono">02 / WEB APP &bull; LARAVEL</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card featured" id="project-sembakoku" data-category="webapp">
+            <img class="preview" src="assets/sembakoku.jpg" alt="Dashboard SembakoKu" width="922" height="533" />
+            <div class="work-content">
+              <h3>SembakoKu <span>Kasir dan inventaris</span></h3>
+              <p>Kasir toko sembako keluarga di Siak dapat mencatat beberapa barang dalam satu transaksi, menghitung kembalian, dan mencetak struk.</p>
             </div>
-            <h3>Sembakoku &mdash; Toko Sembako Siak</h3>
-            <p>
-              Sistem kasir (POS) dan manajemen inventaris berbasis web untuk toko sembako keluarga di Siak, mencakup pencatatan stok, restock, riwayat penjualan, serta cetak struk.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Laravel 13 &bull; PHP 8.3 &bull; Blade</span>
+              <span class="work-stack">PHP · Laravel · Blade · SQL</span>
               <div class="work-links">
-                <a
-                  href="https://sembakoku.vercel.app/demo"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/sembakoku"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="sembakoku" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://sembakoku.vercel.app/demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/sembakoku" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="sembakoku" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="uiux">
-            <div class="work-top">
-              <span class="mono">03 / UI/UX DESIGN &bull; FIGMA</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card" id="project-amikom-event" data-category="webapp kampus">
+            <div class="work-content">
+              <h3>AmikomEvent <span>Tiket acara kampus</span></h3>
+              <p>Mahasiswa menelusuri acara dan mencoba alur pemesanan tiket. Panitia mengelola acara, kategori, dan mitra dari panel admin.</p>
             </div>
-            <h3>SawitNusa &mdash; Agrotech UI/UX</h3>
-            <p>
-              Dashboard kebun dan aplikasi mandor untuk memantau produksi, mencatat panen, membuat tiket angkutan, dan mengekspor laporan.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Figma &bull; Design System &bull; Web &amp; Mobile UI</span>
+              <span class="work-stack">Laravel · Blade · SQL</span>
               <div class="work-links">
-                <a href="sawitnusa.html" class="text-action">Live Demo</a>
-                <a
-                  href="https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  Figma
-                </a>
-                <button class="text-action open-modal" data-project="sawitnusa" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://amikom-event-hub-inky.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/24.12.3172_AmikomEvent" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="amikom-event" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="webapp">
-            <div class="work-top">
-              <span class="mono">04 / WEB APP &bull; KESEHATAN</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card" id="project-sawitnusa" data-category="uiux">
+            <div class="work-content">
+              <h3>SawitNusa <span>Desain UI/UX</span></h3>
+              <p>Dashboard desktop menampilkan tren produksi. Di ponsel, mandor dapat membuka detail blok dan mencatat panen.</p>
             </div>
-            <h3>NadiSehat &mdash; Pelacak Pola Hidup</h3>
-            <p>
-              Aplikasi web pemantau pola hidup harian dengan akun pribadi, kalkulator skor gizi dan aktivitas, grafik analisis SVG (donut, radar, tren), serta konsultasi kesehatan personal.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">HTML5 &bull; CSS3 &bull; JavaScript</span>
+              <span class="work-stack">Figma · Prototipe interaktif</span>
               <div class="work-links">
-                <a
-                  href="https://nadisehat.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/nadisehat"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="nadisehat" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="sawitnusa.html" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0" target="_blank" rel="noopener noreferrer">Figma</a>
+                <button class="text-action open-modal" data-project="sawitnusa" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="webapp">
-            <div class="work-top">
-              <span class="mono">05 / WEB APP &bull; KULINER</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card" id="project-kalis-donuts" data-category="webapp">
+            <div class="work-content">
+              <h3>Kalis Donuts <span>Katalog menu</span></h3>
+              <p>Pelanggan memilih varian donat dan paket berdasarkan kategori, mencari gerai, lalu membuka layanan pemesanan.</p>
             </div>
-            <h3>Kalis Donuts — Katalog Menu</h3>
-            <p>
-              Pengunjung bisa menjelajahi varian donat, bomboloni, dan bagel, memilih paket perayaan, lalu mencari gerai dan tautan pemesanan.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Laravel &bull; Blade &bull; SQLite</span>
+              <span class="work-stack">Laravel · Blade · JavaScript</span>
               <div class="work-links">
-                <a
-                  href="https://kalis-donuts.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/kalis-donuts"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="kalis-donuts" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://kalis-donuts.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/kalis-donuts" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="kalis-donuts" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="webapp">
-            <div class="work-top">
-              <span class="mono">06 / WEB APP &bull; OTOMOTIF</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card" id="project-wfh-auto-group" data-category="webapp">
+            <div class="work-content">
+              <h3>WFH Auto Group <span>Katalog mobil bekas</span></h3>
+              <p>Pembeli bisa menyaring mobil berdasarkan merek, mengurutkan harga, dan membandingkan spesifikasi sebelum menghubungi penjual.</p>
             </div>
-            <h3>WFH Auto Group — Katalog Mobil Bekas</h3>
-            <p>
-              Calon pembeli bisa mencari mobil berdasarkan merek, mengurutkan stok menurut harga, dan membandingkan tahun, jarak tempuh, serta transmisi.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Laravel &bull; Blade &bull; SQLite</span>
+              <span class="work-stack">Laravel · Blade · SQL</span>
               <div class="work-links">
-                <a
-                  href="https://wfh-auto-group.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/wfh-auto-group"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="wfh-auto-group" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://wfh-auto-group.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/wfh-auto-group" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="wfh-auto-group" type="button">Detail</button>
               </div>
             </div>
           </article>
-
-          <article class="work-card reveal" data-category="webapp">
-            <div class="work-top">
-              <span class="mono">07 / WEB APP &bull; AGRITECH</span>
-              <span class="mono muted">2026</span>
+          <article class="work-card" id="project-nadisehat" data-category="webapp">
+            <div class="work-content">
+              <h3>NadiSehat <span>Pencatatan pola hidup</span></h3>
+              <p>Pengguna mencatat makanan, aktivitas, tidur, dan konsumsi air. Grafik membantu mereka membandingkan kebiasaan dari waktu ke waktu.</p>
             </div>
-            <h3>SawitNusa — Manajemen Kebun</h3>
-            <p>
-              Aplikasi Laravel untuk tim kebun dengan akun per anggota, undangan tim, pencatatan panen, tiket angkutan, dan laporan CSV.
-            </p>
             <div class="work-footer">
-              <span class="work-stack">Laravel &bull; Blade &bull; PostgreSQL</span>
+              <span class="work-stack">JavaScript · SVG · Web Storage</span>
               <div class="work-links">
-                <a
-                  href="https://sawitnusa-bagas.vercel.app/demo"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action"
-                >
-                  Live Demo
-                </a>
-                <a
-                  href="https://github.com/bagasmaulana886/sawitnusa"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-action muted"
-                >
-                  GitHub
-                </a>
-                <button class="text-action open-modal" data-project="sawitnusa-laravel" type="button">
-                  Detail
-                </button>
+                <a class="text-action" href="https://nadisehat.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-action" href="https://github.com/bagasmaulana886/nadisehat" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button class="text-action open-modal" data-project="nadisehat" type="button">Detail</button>
               </div>
             </div>
           </article>
         </div>
       </div>
     </section>
-
-    <!-- Education & Experience Section -->
+    <section class="section bordered-section" id="tentang">
+      <div class="container split-layout">
+        <div class="section-label"><h2>Keahlian</h2></div>
+        <div class="capability-table">
+          <div class="cap-row">
+            <h3>Backend</h3>
+            <p><strong>PHP, Laravel, Blade</strong><br>Saya membuat login, undangan anggota, dan pembatasan akses data per kebun di <a href="#project-sawitnusa-laravel">SawitNusa</a>.</p>
+          </div>
+          <div class="cap-row">
+            <h3>Basis data</h3>
+            <p><strong>SQL, PostgreSQL, SQLite</strong><br>Saya menghubungkan penjualan dengan perubahan stok dalam satu transaksi di <a href="#project-sembakoku">SembakoKu</a>.</p>
+          </div>
+          <div class="cap-row">
+            <h3>Frontend</h3>
+            <p><strong>HTML, CSS, JavaScript</strong><br>Saya mengolah input harian menjadi grafik SVG dan menyimpan riwayat di browser pada <a href="#project-nadisehat">NadiSehat</a>.</p>
+          </div>
+          <div class="cap-row">
+            <h3>Desain UI/UX</h3>
+            <p><strong>Figma, prototipe interaktif</strong><br>Saya merancang komponen yang bisa digunakan ulang dan alur kerja mandor untuk <a href="#project-sawitnusa">SawitNusa UI/UX</a>.</p>
+          </div>
+          <div class="cap-row">
+            <h3>Pengelolaan kode</h3>
+            <p><strong>Git, GitHub, Vercel</strong><br>Saya mengelola versi kode, menerbitkan aplikasi, dan menguji tampilan desktop serta ponsel pada <a href="#beranda">portofolio ini</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="section bordered-section" id="pendidikan">
       <div class="container split-layout">
-        <div class="section-label reveal">
-          <span class="mono">03</span>
-          <h2>Pendidikan &amp; Aktivitas</h2>
+        <div class="section-label">
+          <h2>Pendidikan</h2>
         </div>
 
-        <div class="ledger-list reveal">
+        <div class="ledger-list">
           <div class="ledger-item">
             <div class="ledger-period mono">AKTIF</div>
             <div class="ledger-detail">
@@ -436,16 +248,6 @@
             </div>
           </div>
 
-          <div class="ledger-item">
-            <div class="ledger-period mono">MANDIRI</div>
-            <div class="ledger-detail">
-              <h3>Eksplorasi Web &amp; Kolaborasi Produk</h3>
-              <p class="ledger-sub">Frontend Development &amp; UI/UX</p>
-              <p>
-                Membangun proyek latihan berbasis studi kasus nyata, mengikuti seminar teknologi kampus, dan mengelola versi kode menggunakan GitHub.
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -453,15 +255,14 @@
     <!-- Contact Section -->
     <section class="section bordered-section" id="kontak">
       <div class="container split-layout">
-        <div class="section-label reveal">
-          <span class="mono">04</span>
+        <div class="section-label">
           <h2>Kontak</h2>
           <p class="section-note">
-            Terbuka untuk peluang magang, kolaborasi proyek web, maupun diskusi teknis di area Yogyakarta atau jarak jauh.
+            Saya mencari kesempatan magang di bidang pengembangan web di Yogyakarta atau secara jarak jauh.
           </p>
         </div>
 
-        <div class="contact-layout reveal">
+        <div class="contact-layout">
           <div class="contact-direct">
             <div class="direct-row">
               <span class="mono muted">EMAIL</span>
@@ -473,43 +274,18 @@
 
             <div class="direct-row">
               <span class="mono muted">LOKASI</span>
-              <span>Universitas AMIKOM Yogyakarta, Jl. Ring Road Utara, Sleman</span>
+              <span>Yogyakarta, Indonesia</span>
             </div>
 
             <div class="direct-row">
               <span class="mono muted">TAUTAN</span>
               <div class="text-links">
                 <a href="https://github.com/bagasmaulana886" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
               </div>
             </div>
           </div>
 
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="nameInput">Nama</label>
-                <input type="text" id="nameInput" name="name" placeholder="Nama lengkap Anda" required />
-              </div>
-              <div class="form-group">
-                <label for="emailInput">Email</label>
-                <input type="email" id="emailInput" name="email" placeholder="nama@email.com" required />
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="subjectInput">Subjek</label>
-              <input type="text" id="subjectInput" name="subject" placeholder="Keperluan magang / proyek" required />
-            </div>
-
-            <div class="form-group">
-              <label for="messageInput">Pesan</label>
-              <textarea id="messageInput" name="message" rows="4" placeholder="Tuliskan pesan singkat Anda..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
-          </form>
+          <a class="btn btn-primary" href="mailto:bagasmaulana886@gmail.com?subject=Kesempatan%20magang">Tulis email</a>
         </div>
       </div>
     </section>
@@ -532,7 +308,7 @@
       <p id="modalDescription" class="modal-desc"></p>
       <div class="modal-details">
         <div>
-          <h4>Pendekatan &amp; Solusi</h4>
+          <h4>Yang saya kerjakan</h4>
           <p id="modalSolution"></p>
         </div>
         <div>

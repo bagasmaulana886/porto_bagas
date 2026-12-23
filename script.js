@@ -1,77 +1,99 @@
-// Data detail proyek untuk modal interaktif
 const PROJECT_DETAILS = {
   "amikom-event": {
-    category: "01 / Web App • Proyek Kampus",
-    title: "AmikomEvent — Portal Event & Tiket Kampus",
-    description:
-      "Aplikasi web publikasi acara dan pemesanan tiket kampus (Tugas Basis Data Sistem Informasi) yang memisahkan area pengunjung dan panel administrasi pengelola event.",
-    solution:
-      "Merancang skema basis data relasional (events, categories, partners, transactions) beserta alur pengguna dari halaman katalog, detail acara, checkout, hingga halaman My Ticket, ditambah panel admin untuk CRUD event, kategori, partner, dan rekap transaksi.",
-    tech: ["PHP 8.3", "Laravel 13", "Blade", "HTML/CSS", "SQL"],
-    repoUrl: "https://github.com/bagasmaulana886/24.12.3172_AmikomEvent",
-    liveUrl: "https://amikom-event-hub-inky.vercel.app"
+    "category": "Tiket acara kampus",
+    "title": "AmikomEvent — Tiket acara kampus",
+    "description": "Mahasiswa menelusuri acara dan mencoba alur pemesanan tiket. Panitia mengelola acara, kategori, dan mitra dari panel admin.",
+    "solution": "Dalam tugas basis data ini saya memisahkan halaman pengunjung dan panel panitia. Saya merancang relasi acara dengan kategori dan membuat simulasi checkout hingga tampilan tiket.",
+    "tech": [
+      "PHP 8.3",
+      "Laravel 13",
+      "Blade",
+      "HTML/CSS",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/24.12.3172_AmikomEvent",
+    "liveUrl": "https://amikom-event-hub-inky.vercel.app"
   },
-  sembakoku: {
-    category: "02 / Web App • Laravel",
-    title: "Sembakoku — Sistem Kasir & Inventaris Toko",
-    description:
-      "Aplikasi web kasir (Point of Sale) dan manajemen stok untuk toko sembako keluarga di Siak. Dirancang agar pencatatan barang masuk, transaksi harian, dan laporan penjualan jauh lebih rapi daripada pembukuan manual.",
-    solution:
-      "Membangun alur kasir (POS) lengkap dengan checkout dan cetak struk transaksi, pemantauan batas stok minimum beserta riwayat pergerakan stok (restock & penjualan), dashboard ringkasan, serta ekspor data produk dan laporan penjualan ke format CSV.",
-    tech: ["PHP 8.3", "Laravel 13", "Blade", "JavaScript", "CSS", "SQL"],
-    repoUrl: "https://github.com/bagasmaulana886/sembakoku",
-    liveUrl: "https://sembakoku.vercel.app/demo"
+  "sembakoku": {
+    "category": "Kasir dan inventaris",
+    "title": "SembakoKu — Kasir dan inventaris",
+    "description": "Kasir toko sembako keluarga di Siak dapat mencatat beberapa barang dalam satu transaksi, menghitung kembalian, dan mencetak struk.",
+    "solution": "Saya menggabungkan pencatatan penjualan dan pengurangan stok dalam satu transaksi database. Server mengunci baris produk saat memeriksa persediaan. Demo publik menyimpan transaksi contoh di tab pengunjung.",
+    "tech": [
+      "PHP 8.3",
+      "Laravel 13",
+      "Blade",
+      "JavaScript",
+      "CSS",
+      "SQL"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/sembakoku",
+    "liveUrl": "https://sembakoku.vercel.app/demo"
   },
-  sawitnusa: {
-    category: "03 / UI/UX Design • Figma",
-    title: "SawitNusa — Agrotech Design System & UI",
-    description:
-      "Perancangan UI/UX dan design system modular di Figma untuk platform manajemen perkebunan kelapa sawit berkelanjutan, terdiri dari halaman Design System & Components, Web Dashboard, serta Mobile App.",
-    solution:
-      "Dashboard produksi dan beranda mandor menghubungkan pencarian blok, perhitungan tonase, tiket PKS, armada, tugas, dan ekspor CSV. Prototipe memakai data simulasi yang tersimpan di browser. Di Figma, saya menyusun token warna semantik agroteknologi (Deep Palm, Emerald Core, Harvest Gold), tipografi Plus Jakarta Sans, serta komponen UI modular (BrandLogo, Button, StatusBadge, NavItem, dan KpiCard) untuk kebutuhan pemantauan panen TBS, rendemen CPO, dan status sertifikasi ISPO/RSPO.",
-    tech: ["Figma", "Design System", "HTML", "CSS", "JavaScript"],
-    repoUrl: "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
-    repoLabel: "Lihat di Figma",
-    liveUrl: "sawitnusa.html"
+  "sawitnusa": {
+    "category": "Desain UI/UX",
+    "title": "SawitNusa — Desain UI/UX",
+    "description": "Dashboard desktop menampilkan tren produksi. Di ponsel, mandor dapat membuka detail blok dan mencatat panen.",
+    "solution": "Saya membuat komponen tombol, kartu indikator, dan penanda status di Figma. Enam layar mobile menghubungkan beranda, input panen, blok, tiket, armada, dan profil. Prototipe web memakai data contoh.",
+    "tech": [
+      "Figma",
+      "Design System",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "repoUrl": "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
+    "repoLabel": "Lihat di Figma",
+    "liveUrl": "sawitnusa.html"
   },
-  nadisehat: {
-    category: "04 / Web App • Kesehatan",
-    title: "NadiSehat — Web Kesehatan & Pola Hidup",
-    description:
-      "Aplikasi web kesehatan berbasis HTML, CSS, dan JavaScript untuk memantau pola hidup harian, menganalisis keseimbangan gizi dan aktivitas, serta menyediakan konsultasi kesehatan yang disesuaikan dengan profil pengguna.",
-    solution:
-      "Membangun sistem akun terisolasi per pengguna dengan riwayat penyakit (Maag/GERD, Hipertensi, Diabetes, dan lainnya), kalkulator skor pola hidup (asupan makanan, aktivitas, hidrasi, tidur, stres, IMT), visualisasi grafik SVG interaktif (Donut, Radar 5 Pilar, Batang, dan Area Chart), serta halaman konsultasi dengan ringkasan kondisi siap cetak.",
-    tech: ["HTML5", "CSS3", "JavaScript", "SVG Charts", "LocalStorage"],
-    repoUrl: "https://github.com/bagasmaulana886/nadisehat",
-    liveUrl: "https://nadisehat.vercel.app"
+  "nadisehat": {
+    "category": "Pencatatan pola hidup",
+    "title": "NadiSehat — Pencatatan pola hidup",
+    "description": "Pengguna mencatat makanan, aktivitas, tidur, dan konsumsi air. Grafik membantu mereka membandingkan kebiasaan dari waktu ke waktu.",
+    "solution": "Saya membuat kalkulator dan grafik SVG dengan JavaScript. Riwayat disimpan di browser berdasarkan ID pengguna. Untuk mencoba aplikasi, buat akun lokal di halaman masuk.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "SVG Charts",
+      "LocalStorage"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/nadisehat",
+    "liveUrl": "https://nadisehat.vercel.app"
   },
   "kalis-donuts": {
-    category: "05 / Web App • Kuliner",
-    title: "Kalis Donuts — Katalog Menu",
-    description:
-      "Pengunjung bisa menjelajahi varian donat, bomboloni, dan bagel, memilih paket perayaan, lalu mencari gerai dan tautan pemesanan.",
-    solution:
-      "Mengelompokkan menu berdasarkan jenis produk dan menampilkan foto tiap varian. Admin dapat memperbarui menu dan tautan pemesanan melalui dashboard.",
-    tech: ["Laravel 12", "Blade", "SQLite", "JavaScript"],
-    repoUrl: "https://github.com/bagasmaulana886/kalis-donuts",
-    liveUrl: "https://kalis-donuts.vercel.app"
+    "category": "Katalog menu",
+    "title": "Kalis Donuts — Katalog menu",
+    "description": "Pelanggan memilih varian donat dan paket berdasarkan kategori, mencari gerai, lalu membuka layanan pemesanan.",
+    "solution": "Saya menghubungkan katalog dengan panel admin untuk memperbarui produk dan tautan pesanan. Blade menampilkan data menu yang sama di halaman pelanggan.",
+    "tech": [
+      "Laravel 12",
+      "Blade",
+      "SQLite",
+      "JavaScript"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/kalis-donuts",
+    "liveUrl": "https://kalis-donuts.vercel.app"
   },
   "wfh-auto-group": {
-    category: "06 / Web App • Otomotif",
-    title: "WFH Auto Group — Katalog Mobil Bekas",
-    description:
-      "Calon pembeli bisa mencari mobil berdasarkan merek, mengurutkan stok menurut harga, dan membandingkan tahun, jarak tempuh, serta transmisi.",
-    solution:
-      "Menampilkan spesifikasi utama pada kartu mobil, lalu menyediakan galeri foto dan kontak penjual di halaman detail. Admin dapat mengelola stok dan foto kendaraan.",
-    tech: ["Laravel 12", "Blade", "SQLite", "JavaScript"],
-    repoUrl: "https://github.com/bagasmaulana886/wfh-auto-group",
-    liveUrl: "https://wfh-auto-group.vercel.app"
+    "category": "Katalog mobil bekas",
+    "title": "WFH Auto Group — Katalog mobil bekas",
+    "description": "Pembeli bisa menyaring mobil berdasarkan merek, mengurutkan harga, dan membandingkan spesifikasi sebelum menghubungi penjual.",
+    "solution": "Saya menerapkan pencarian dan filter pada kueri inventaris. Admin bisa mengatur urutan tampil, foto, dan status mobil. Pengunjung hanya melihat kendaraan yang dipublikasikan.",
+    "tech": [
+      "Laravel 12",
+      "Blade",
+      "SQLite",
+      "JavaScript"
+    ],
+    "repoUrl": "https://github.com/bagasmaulana886/wfh-auto-group",
+    "liveUrl": "https://wfh-auto-group.vercel.app"
   },
   "sawitnusa-laravel": {
-    "category": "07 / Web App • Laravel",
-    "title": "SawitNusa — Manajemen Kebun",
-    "description": "Aplikasi Laravel untuk tim kebun dengan akun per anggota, undangan tim, pencatatan panen, tiket angkutan, dan laporan CSV.",
-    "solution": "Pemilik kebun membagikan kode undangan kepada anggota. Laravel memisahkan data tiap kebun, menghitung tonase, menyimpan tiket, dan mengelola tugas tim. Data tim disimpan di PostgreSQL Neon.",
+    "category": "Manajemen kebun",
+    "title": "SawitNusa — Manajemen kebun",
+    "description": "Pemilik mengundang anggota dengan kode kebun. Satu tim bisa mencatat panen, mencetak tiket, dan memantau tugas bersama.",
+    "solution": "Saya membatasi akses berdasarkan ID kebun di server. Saya menguji tiga akun untuk memastikan anggota satu tim bisa berbagi tiket dan pengguna kebun lain hanya melihat datanya sendiri. Demo publik menggunakan data simulasi.",
     "tech": [
       "Laravel 12",
       "Blade",
@@ -95,7 +117,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalContactBtn = document.getElementById("modalContactBtn");
   const copyEmailBtn = document.getElementById("copyEmailBtn");
   const emailText = document.getElementById("emailText");
-  const contactForm = document.getElementById("contactForm");
   const toast = document.getElementById("toast");
   const yearEl = document.getElementById("currentYear");
 
@@ -166,30 +187,15 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", updateActiveNav, { passive: true });
   updateActiveNav();
 
-  // Scroll reveal
-  const revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-    revealEls.forEach((el) => observer.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add("visible"));
-  }
-
   // Project filtering
   filterBtns.forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.classList.contains("active")));
     btn.addEventListener("click", () => {
       const filter = btn.dataset.filter;
-      filterBtns.forEach((b) => b.classList.remove("active"));
+      filterBtns.forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
       btn.classList.add("active");
 
       projectCards.forEach((card) => {
@@ -200,7 +206,15 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Project modal
+  document.querySelectorAll('.cap-row a[href^="#project-"]').forEach(link => {
+    link.addEventListener("click", () => {
+      if (document.querySelector(link.hash).classList.contains("hidden")) {
+        document.querySelector('[data-filter="all"]').click();
+      }
+    });
+  });
+
+  let previousFocus;
   function openProjectModal(projectKey) {
     const data = PROJECT_DETAILS[projectKey];
     if (!data || !modal) return;
@@ -244,13 +258,20 @@ document.addEventListener("DOMContentLoaded", () => {
       modalContactBtn.className = data.liveUrl ? "btn btn-outline" : "btn btn-primary";
     }
 
+    previousFocus = document.activeElement;
     modal.classList.add("open");
+    document.querySelector("main").inert = true;
+    document.querySelector("header").inert = true;
+    document.querySelector("footer").inert = true;
+    modalClose.focus();
     modal.setAttribute("aria-hidden", "false");
   }
 
   function closeProjectModal() {
     if (!modal) return;
     modal.classList.remove("open");
+    document.querySelectorAll("main, header, footer").forEach(el => el.inert = false);
+    previousFocus?.focus({ preventScroll: true });
     modal.setAttribute("aria-hidden", "true");
   }
 
@@ -290,27 +311,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Contact form
-  if (contactForm) {
-    contactForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("nameInput").value.trim();
-      const email = document.getElementById("emailInput").value.trim();
-      const subject = document.getElementById("subjectInput").value.trim();
-      const message = document.getElementById("messageInput").value.trim();
-
-      if (!name || !email || !subject || !message) {
-        showToast("Lengkapi seluruh kolom formulir");
-        return;
-      }
-
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showToast("Format email belum valid");
-        return;
-      }
-
-      showToast(`Terima kasih ${name}, pesan Anda tercatat.`);
-      contactForm.reset();
-    });
-  }
 });
