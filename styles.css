@@ -2,17 +2,17 @@
    Editorial Design Tokens
    =========================== */
 :root {
-  --bg: #faf9f5;
+  --bg: #f7f6f3;
   --bg-surface: #ffffff;
-  --bg-subtle: #eeece6;
-  --border: #dfddd6;
-  --border-strong: #c6c3b9;
+  --bg-subtle: #ecebe7;
+  --border: #dddcd8;
+  --border-strong: #bbbbc0;
 
-  --text: #112f2c;
-  --text-soft: #3a3d45;
-  --text-muted: #596963;
+  --text: #182438;
+  --text-soft: #384457;
+  --text-muted: #596374;
 
-  --accent: #086859;
+  --accent: #284567;
   --accent-ink: #ffffff;
 
   --shadow-modal: 0 24px 60px -15px rgba(20, 21, 24, 0.22);
@@ -21,18 +21,18 @@
 }
 
 [data-theme="dark"] {
-  --bg: #101114;
-  --bg-surface: #17191e;
-  --bg-subtle: #1e2027;
-  --border: #272a33;
-  --border-strong: #3d4250;
+  --bg: #101722;
+  --bg-surface: #182231;
+  --bg-subtle: #202c3c;
+  --border: #303e51;
+  --border-strong: #48576a;
 
-  --text: #f3f4f6;
-  --text-soft: #c7cbd4;
-  --text-muted: #8b919e;
+  --text: #f5f3ee;
+  --text-soft: #ccd3dd;
+  --text-muted: #a1adbd;
 
-  --accent: #8bdfc8;
-  --accent-ink: #101114;
+  --accent: #d8bb90;
+  --accent-ink: #101722;
 
   --shadow-modal: 0 24px 60px -15px rgba(0, 0, 0, 0.65);
 }
@@ -234,12 +234,12 @@ img, svg {
   display: flex;
   justify-content: center;
   align-items: end;
-  background: linear-gradient(145deg,#e0efe8,#a2c9b9);
+  background: linear-gradient(145deg,#e9e1d5,#c5b299);
   border-radius: 48% 48% 12px 12px;
   overflow: hidden;
 }
 [data-theme="dark"] .portrait-stage {
-  background: linear-gradient(140deg,#2b6456,#183c33);
+  background: linear-gradient(140deg,#46556b,#263345);
 }
 .hero-cutout {
   width: 69%;
@@ -256,7 +256,7 @@ img, svg {
 }
 .eyebrow::before {
   content: "";
-  background: #18956c;
+  background: #a37842;
   width: 9px;
   height: 9px;
   border-radius: 50%;
