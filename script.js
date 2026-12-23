@@ -1,4 +1,21 @@
 const PROJECT_DETAILS = {
+  "manajer-mahasiswa": {
+  "category": "Keuangan dan jadwal kuliah",
+  "title": "Manajer Mahasiswa",
+  "description": "Mahasiswa bisa menyisihkan uang tagihan dan tabungan dari kiriman, memantau batas belanja harian, serta mengurutkan tugas berdasarkan tenggat.",
+  "solution": "Saya membuat layanan Laravel yang menghitung ulang saldo setiap kali transaksi berubah. Policy membatasi akses per akun, sedangkan Sanctum mengamankan API. Siklus berjalan 7 atau 30 hari. Versi web menampilkan pratinjau sambil menunggu koneksi MySQL. Fitur lengkap dapat dijalankan secara lokal.",
+  "tech": [
+    "Laravel 12",
+    "PHP 8.2",
+    "MySQL",
+    "Sanctum",
+    "Blade",
+    "Tailwind CSS",
+    "Alpine.js"
+  ],
+  "repoUrl": "https://github.com/bagasmaulana886/manajer-mahasiswa",
+  "liveUrl": "https://manajer-mahasiswa-bagas.vercel.app"
+},
   "amikom-event": {
     "category": "Tiket acara kampus",
     "title": "AmikomEvent — Tiket acara kampus",
@@ -237,6 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (modalLiveBtn) {
       if (data.liveUrl) {
         modalLiveBtn.href = data.liveUrl;
+        modalLiveBtn.textContent = projectKey === "manajer-mahasiswa" ? "Pratinjau" : "Live Demo";
         modalLiveBtn.hidden = false;
       } else {
         modalLiveBtn.hidden = true;
