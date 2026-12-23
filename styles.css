@@ -779,3 +779,14 @@ body:has(.modal-backdrop.open) { overflow:hidden; }
     padding: 3.5rem 0;
   }
 }
+
+#project-amikom-event { --accent:#493e62; }
+[data-theme="dark"] #project-amikom-event { --accent:#c0b6d5; }
+#project-sembakoku { --accent:#73344a; }
+[data-theme="dark"] #project-sembakoku { --accent:#daaab5; }
+#project-sawitnusa-laravel { --accent:#375c79; }
+[data-theme="dark"] #project-sawitnusa-laravel { --accent:#b1c9df; }
+#project-nadisehat { --accent:#34546e; }
+[data-theme="dark"] #project-nadisehat { --accent:#a9c5d6; }
+#project-sawitnusa { --accent:#67432b; }
+[data-theme="dark"] #project-sawitnusa { --accent:#d6b593; }
