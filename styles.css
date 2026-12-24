@@ -798,3 +798,25 @@ body:has(.modal-backdrop.open) { overflow:hidden; }
   .hero-cta { gap: .5rem; }
   .hero-cta .btn { padding-inline: clamp(.45rem, 5vw - .55rem, .75rem); font-size: .85rem; }
 }
+
+.certificate {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+.certificate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.certificate h3 { margin: .5rem 0; }
+.certificate .btn { margin-top: 1rem; }
+@media (max-width: 960px) {
+  .nav-links { gap: 1rem; }
+}
+@media (max-width: 640px) {
+  .certificate { grid-template-columns: 1fr; gap: 1rem; }
+}
