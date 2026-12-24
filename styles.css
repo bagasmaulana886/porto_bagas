@@ -793,3 +793,8 @@ body:has(.modal-backdrop.open) { overflow:hidden; }
 
 #project-manajer-mahasiswa { --accent:#73540a; }
 [data-theme="dark"] #project-manajer-mahasiswa { --accent:#f7cc38; }
+
+@media (max-width: 420px) {
+  .hero-cta { gap: .5rem; }
+  .hero-cta .btn { padding-inline: clamp(.45rem, 5vw - .55rem, .75rem); font-size: .85rem; }
+}
