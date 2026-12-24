@@ -790,3 +790,6 @@ body:has(.modal-backdrop.open) { overflow:hidden; }
 [data-theme="dark"] #project-nadisehat { --accent:#a9c5d6; }
 #project-sawitnusa { --accent:#67432b; }
 [data-theme="dark"] #project-sawitnusa { --accent:#d6b593; }
+
+#project-manajer-mahasiswa { --accent:#73540a; }
+[data-theme="dark"] #project-manajer-mahasiswa { --accent:#f7cc38; }
