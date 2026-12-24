@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "porto-bagas-delta.vercel.app"
+        }
+      ],
+      "destination": "https://portobagas.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
