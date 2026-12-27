@@ -1,4 +1,12 @@
 const PROJECT_DETAILS = {
+  "rt04": {
+    "category": "Administrasi warga",
+    "title": "Portal RT 04",
+    "description": "Warga bisa mengurus surat pengantar, melihat iuran, dan melaporkan masalah lingkungan. Pengurus memeriksa data keluarga dan mengelola kas RT.",
+    "solution": "Di aplikasi Laravel, warga hanya bisa mengakses data keluarga sendiri. Grafik penduduk dihitung dari anggota keluarga yang disetujui. Coba ajukan surat sebagai warga, lalu pilih Pengurus untuk menyetujuinya. Demo ini memakai data fiktif dan berjalan di browser tanpa terhubung ke database warga.",
+    "tech": ["Laravel 12", "PostgreSQL", "Blade", "Tailwind CSS", "Alpine.js", "Dompdf"],
+    "liveUrl": "/rt04/"
+  },
   "manajer-mahasiswa": {
   "category": "Keuangan dan jadwal kuliah",
   "title": "Manajer Mahasiswa",

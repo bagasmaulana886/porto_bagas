@@ -1,0 +1,225 @@
+body.portal {
+    --navy: #132f42;
+    --blue: #125954;
+    --ocean: #23526a;
+    --leaf: #106158;
+    --mint: #e5f0ec;
+    --gold: #c29851;
+    --rule: #d6dfde;
+    --quiet: #475d68;
+    --heading: Georgia, Cambria, "Times New Roman", serif;
+    color: var(--navy);
+    background-color: #f7f7f3;
+}
+.portal.overview { background-color: #fdfcf9 }
+.portal .btn, .portal .secondary, .portal .danger { border-radius: 7px; box-shadow: none }
+.portal .btn { background: var(--blue) }
+.portal .btn:hover { background: #0b4544; box-shadow: 0 2px 0 #072d32 }
+.portal .secondary:hover,.portal .danger:hover, .portal summary:hover { text-decoration:underline; text-underline-offset:4px }
+.portal:not(.overview) h1 { font-family:var(--heading); font-weight:600; letter-spacing:-.02em; line-height:1.2 }
+.portal:not(.overview) main>a.secondary:first-of-type { border:0; background:none; color:var(--leaf); padding-inline:0!important }
+.portal-header .rt-mark img { flex: none; object-fit: contain }
+.portal .portal-header { border-top: 4px solid var(--navy) }
+.portal .btn:active { box-shadow: none; transform: translateY(1px) }
+.portal .link { color: var(--blue); min-height: 44px }
+.portal .link:hover, .rt-mark:hover strong, .portal-header a.font-bold:hover { text-decoration: underline; text-underline-offset: 4px }
+.portal :focus-visible { outline: 3px solid #0c5464; outline-offset: 3px; box-shadow: 0 0 0 3px #fff }
+.portal .small { color: var(--quiet) }
+.portal .navlink { border-radius: 7px }
+.portal .navlink:hover { text-decoration: underline }
+.portal .navlink svg.lucide { color: var(--blue) }
+.portal .panel { border-color: var(--rule); border-radius: 10px; box-shadow: none }
+.portal .badge { border-radius: 5px }
+.portal .portal-login { min-height: 44px; padding: 10px 16px }
+.portal .menu-trigger { min-width: 44px; min-height: 44px; border-radius: 8px }
+.menu-trigger:hover, .menu-trigger[aria-expanded=true] { background: var(--mint); box-shadow: inset 0 0 0 1px var(--blue) }
+.main-links { gap: clamp(1.2rem, 2.4vw, 2.35rem) }
+.main-links a { font-weight: 650; position: relative; display: flex; align-items: center; min-height: 48px }
+.main-links a::after {
+    content: ''; position: absolute; inset: auto 0 0; height: 3px;
+    background: var(--gold); transform: scaleX(0); transform-origin: left;
+    transition: transform .18s ease;
+}
+.main-links a:hover::after, .main-links a[aria-current]::after { transform: scaleX(1) }
+.main-links a:hover, .main-links a[aria-current] { color: var(--blue) }
+.page-progress { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--navy); color: white; padding: 10px 18px; z-index: 50; border-radius: 8px }
+.portal-stream { display: grid; gap: 2rem; grid-template-columns: minmax(0,1fr) }
+.overview main.wrap { padding-top: 1.1rem }
+.greeting {
+    position: relative; isolation: isolate; overflow: hidden;
+    background: linear-gradient(108deg,#102f43 12%,#143c4c 54%,#185750 100%);
+    color: #fffdf7;
+    border-radius: 12px;
+}
+.neighbourhood { position: absolute; z-index: -1; bottom: 0; right: 0; width: min(86%, 420px); height: auto; max-height: 100%; object-fit: contain; object-position: right bottom; filter: grayscale(1); mix-blend-mode: luminosity; opacity:.52 }
+.greeting-copy { padding: 1.25rem 1.25rem min(38vw,180px) }
+.greeting .local-date { font-weight: 550; font-size: .93rem; display: flex; align-items: center; gap: .6rem; color: #dae9e8 }
+.greeting .local-date svg { color: #e9ca92 }
+.greeting h1 { font-family:var(--heading); font-size: clamp(1.62rem, 8.1vw, 3.6rem); font-weight: 500; letter-spacing: -.025em; line-height: 1.12; margin: .75rem 0 .55rem; overflow-wrap: anywhere }
+.greeting h1 span { color: #f2d59f; white-space: nowrap }
+.greeting .address { font-size: 1rem; line-height: 1.5; color: #f0f6f5; font-weight: 500 }
+.greeting .join-link { background: #f0d49f; color: #112d3f; margin-top: 1.1rem; min-height: 46px }
+.greeting .join-link:hover { background: #ffe4b2; color: #112d3f; box-shadow: 0 3px 0 #9f7a40 }
+.member-greeting .greeting-copy { padding-bottom: min(35vw,160px) }
+.member-greeting .neighbourhood { width: min(77%,370px) }
+.member-greeting h1 { font-size: clamp(1.55rem, 5vw, 2.5rem) }
+.section-lead { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; justify-content: space-between; margin-bottom: 1rem }
+.portal-stream h2, .cash-report h2 { font-family:var(--heading); font-weight: 600; letter-spacing: -.02em; font-size: clamp(1.6rem,2.3vw,1.96rem); line-height: 1.2 }
+.section-lead h2 + .small { margin-top: .25rem }
+.chart-tools, .chart-switch { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem }
+.chart-switch { background: #e9efed; padding: 3px; gap: 2px; border-radius: 8px }
+.chart-switch button { color: var(--quiet); font-weight: 700; font-size: .94rem; min-height: 44px; border-radius: 8px; padding: 0 1.1rem; transition: color .15s,background .15s }
+.chart-switch button:hover { text-decoration: underline; text-underline-offset: 4px }
+.chart-switch button[aria-pressed=true] { color: white; background: var(--blue); box-shadow: inset 0 -2px 0 #0b4544 }
+.census {
+    border: 1px solid var(--rule); border-radius: 12px; background:white;
+    display: grid; grid-template-columns: minmax(0,1fr);
+    font-variant-numeric: tabular-nums; overflow: hidden;
+}
+.population-totals {
+    background: var(--navy); color: white; display: grid; grid-template-columns: 1fr 1fr;
+    gap: 1rem; padding: 1.25rem; font-weight: 600; align-items: center
+}
+.population-totals dt { font-size: .95rem }
+.population-totals dd { color: #d6e8f6; font-size: .94rem; line-height: 1.5; margin-top: .3rem; overflow-wrap: anywhere }
+.population-totals strong { display: inline-block; vertical-align: baseline; font-size: clamp(2.2rem, 3.5vw, 3rem); color: #f2d59f; font-weight: 700; line-height: 1.1; margin-right: .22rem; letter-spacing: -.035em }
+.population-totals div + div strong { color: white }
+.gender-plot, .age-plot, .no-residents { padding: 1.25rem; min-width: 0 }
+.census h3 { font-size: 1.17rem; font-weight: 750; letter-spacing: -.025em }
+.no-residents { align-self: center; grid-column: span 1 }
+.gender-plot, .age-plot { display: flex; flex-direction: column }
+.donut-body { flex: 1; display: flex; gap: clamp(1rem, 2.2vw, 2.2rem); align-items: center; margin-top: 1rem }
+.population-ring { width: 46%; height: auto; flex-shrink: 0; max-width: 150px }
+.segment-0 { --segment: var(--ocean) }
+.segment-1 { --segment: var(--gold) }
+.segment-2 { --segment: #859ba9 }
+.slice { stroke: var(--segment); animation: draw-ring .68s cubic-bezier(.25,.8,.2,1) both }
+@keyframes draw-ring { from { stroke-dasharray: 0 100 } }
+.legend { display: grid; gap: .9rem; min-width: 0 }
+.legend dt { font-size: .96rem; font-weight: 650; display: flex; align-items: center; gap: .55rem; overflow-wrap: anywhere }
+.legend dt::before { content: ''; width: .75rem; height: .75rem; flex: none; border-radius: 50%; background: var(--segment) }
+.legend dd { padding-left: 1.3rem; font-size: .92rem; color: var(--quiet); line-height: 1.35 }
+.legend b { font-weight: 800; font-size: 1.35rem; color: var(--navy) }
+.age-plot { border-top: 1px solid var(--rule) }
+.age-list { display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: .7rem; margin-top: 1rem }
+.age-list>div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .4rem .25rem }
+.age-list dt { font-size: .98rem; font-weight: 700 }
+.age-list dt span { color: var(--quiet); font-weight: 500; font-size: .87rem; margin-left: .3rem; display: inline-block }
+.age-list dd { font-size: .94rem; color: var(--quiet) }
+.age-list b { font-size: 1.05rem; font-weight: 800; color: var(--navy) }
+.age-track { grid-column: span 2; overflow: hidden; background: #e7eff0; height: 10px; border-radius: 3px }
+.age-track span { display: block; height: 100%; background: #29796f; border-radius: inherit; transform-origin: left; animation: grow-age .5s ease-out both }
+@keyframes grow-age { from { transform: scaleX(0) } }
+.neighbourhood-info { display: grid; gap: 2rem; grid-template-columns: minmax(0,1fr); align-items: start }
+.neighbourhood-info .section-lead { min-height: 44px; margin-bottom: .65rem }
+.notice-list, .directory { border-top: 2px solid var(--navy) }
+.notice-list a, .directory>div { display: flex; align-items: center; padding: 1rem 0; gap: .85rem; border-bottom: 1px solid var(--rule) }
+.notice-list time { color: var(--blue); font-weight: 700; font-size: .95rem; line-height: 1.35; width: 3rem; text-align: center; flex: none }
+.notice-list time b { display: block; font-size: 1.75rem; letter-spacing: -.04em; line-height: 1.2; font-weight: 800 }
+.notice-kind { color: var(--leaf); font-size: .88rem; font-weight: 700 }
+.notice-list h3 { margin: .12rem 0; font-size: 1.08rem; line-height: 1.35 }
+.notice-preview { font-size: .96rem; color: var(--quiet); white-space: nowrap; text-overflow: ellipsis; overflow: hidden }
+.notice-list svg { margin-left: auto; color: var(--blue); transition: transform .18s }
+.notice-list a:hover h3 { text-decoration: underline; text-underline-offset: 4px }
+.notice-list a:hover svg { transform: translateX(3px) }
+.directory>div { min-height: 107px }
+.directory>div>svg.lucide { color: var(--leaf); font-size: 1.25rem }
+.directory h3 { font-size: 1.06rem; line-height: 1.4 }
+.directory p { font-size: 1rem; color: var(--quiet) }
+.directory a { display: grid; place-items: center; background: var(--leaf); color: #fff; border-radius: 50%; width: 46px; height: 46px }
+.directory a:hover { background: #005644; box-shadow: 0 0 0 4px var(--mint) }
+.cash-ledger { display: grid; border-radius: 14px; background: #edf5f5; overflow: hidden }
+.cash-ledger div { padding: 1rem 1.25rem; display: flex; flex-wrap: wrap; gap: .4rem; align-items: baseline; justify-content: space-between; min-width: 0 }
+.cash-ledger div+div { border-top: 1px solid #cbdfe0 }
+.cash-ledger dt { font-weight: 600 }
+.cash-ledger dd { font-variant-numeric: tabular-nums; letter-spacing: -.025em; font-weight: 800; font-size: 1.2rem; overflow-wrap: anywhere }
+.cash-ledger div:last-child { color: #fff; background: var(--leaf) }
+.task-strip, .work-list { display: grid; grid-template-columns: minmax(0,1fr) }
+.task-strip { margin-top: -1.5rem }
+.task-strip a, .work-list a { min-width: 0; display: flex; flex-direction: column; gap: .25rem; padding: 1rem 0; border-bottom: 1px solid var(--rule) }
+.task-strip strong { color: var(--blue); font-size: 1.03rem; font-weight: 750 }
+.task-strip a span, .work-list p { color: var(--quiet); font-size: .96rem; overflow-wrap: anywhere }
+.task-strip a:hover strong, .work-list a:hover .link { text-decoration: underline; text-underline-offset: 4px }
+.work-list { border-top: 2px solid var(--navy) }
+.work-list h3 { display: flex; gap: 1rem; justify-content: space-between; margin-bottom: .4rem }
+.work-list h3 span { color: var(--blue) }
+.work-list a .link { margin-top: auto }
+.watch-table thead { color: var(--navy); background: #e7f1f4 }
+.watch-table tbody tr.bg-violet-50 { background: var(--mint) }
+.watch-table tbody .badge { background: var(--leaf) }
+.watch-table tbody tr th { color: var(--navy) }
+.watch-table tbody tr td button.link { min-width: 44px }
+@media (max-width: 410px) {
+    .portal .portal-login { padding-inline: 10px; font-size: .9rem }
+    .portal .portal-login svg { display: none }
+    .portal .rt-mark { gap: 5px }
+    .portal .rt-mark img { width: 36px; height: 36px }
+    .portal .rt-mark span span { font-size: .72rem }
+    .portal .portal-header .spread { gap: 4px }
+    .population-totals { padding: 1rem .85rem; gap: .5rem }
+    .population-totals dt { font-size: .9rem }
+    .population-totals dd { font-size: .85rem }
+    .age-plot, .gender-plot { padding: 1.1rem .95rem }
+    .legend dt { font-size: .9rem }
+    .age-list dt span { display: block; margin-left: 0 }
+    .chart-tools { gap: .35rem; width: 100%; justify-content: space-between }
+    .chart-switch { flex: 1 }
+    .chart-switch button { flex: 1; padding: 0 .6rem }
+    .greeting .address { font-size: .93rem }
+}
+@media (min-width: 525px) and (max-width: 767px) {
+    .neighbourhood { width: 65% }
+    .greeting-copy { padding-bottom: 6rem }
+    .greeting .address { max-width: 76%; text-wrap: balance }
+    .member-greeting .greeting-copy { padding-bottom: 5rem }
+    .member-greeting .neighbourhood { width: 50% }
+}
+@media (min-width: 650px) {
+    .portal-stream { gap: 2.5rem }
+    .task-strip, .work-list { display: flex }
+    .task-strip a, .work-list a { flex: 1; padding: .6rem 1.3rem; border-bottom: 0 }
+    .task-strip a+a, .work-list a+a { border-left: 1px solid var(--rule) }
+    .task-strip a:first-child, .work-list a:first-child { padding-left: 0 }
+    .task-strip a:last-child, .work-list a:last-child { padding-right: 0 }
+    .work-list { padding-top: 1rem }
+    .census { grid-template-columns: 1fr 1fr }
+    .population-totals { grid-column: span 2; padding: 1.25rem 1.75rem }
+    .population-totals div { display: flex; gap: 1rem; align-items: center }
+    .population-totals dd { margin: 0 }
+    .age-plot { border-top: none; border-left: 1px solid var(--rule) }
+    .no-residents { grid-column: span 2 }
+    .cash-ledger { grid-template-columns: repeat(2, minmax(0,1fr)) }
+    .cash-ledger div { flex-direction: column; padding: 1.25rem 1.4rem }
+    .cash-ledger div+div { border-top: none }
+}
+@media (min-width: 768px) {
+    .greeting-copy { padding: 2.1rem 2.5rem; max-width: 61% }
+    .greeting h1 { font-size: clamp(2.5rem,4.4vw,3.75rem) }
+    .greeting .address { max-width: 90%; font-size: 1.1rem; text-wrap: balance }
+    .greeting .join-link { margin-top: 1.4rem }
+    .neighbourhood { width: 57%; max-width: none }
+    .member-greeting .neighbourhood { width: 41% }
+    .member-greeting .greeting-copy { padding: 1.8rem 2rem; max-width: 66% }
+    .member-greeting h1 { font-size: clamp(2rem,3.4vw,2.7rem) }
+    .watch-table tbody tr td { padding-block: .6rem }
+}
+@media (min-width: 960px) {
+    .overview main.wrap { padding-top: 1.5rem }
+    .greeting-copy { padding: 2.25rem 2.75rem }
+    .greeting .address { max-width: 100% }
+    .portal-stream { gap: 2.55rem }
+    .census { grid-template-columns: 22% 37.5% 40.5% }
+    .population-totals { display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 1rem; padding: 1.45rem clamp(1.2rem,2.3vw,2rem) }
+    .population-totals div { display: block }
+    .population-totals dt { font-size: 1rem }
+    .population-totals dd { margin-top: .3rem }
+    .population-totals div+div { border-top: 1px solid #476278; padding-top: 1rem }
+    .population-totals { grid-column: auto }
+    .age-plot, .gender-plot { padding: 1.65rem clamp(1.35rem,2.6vw,2.25rem) }
+    .neighbourhood-info { grid-template-columns: minmax(0,1.65fr) minmax(0,1fr); gap: clamp(2.25rem,5vw,4.5rem) }
+    .notice-list a, .directory>div { gap: 1.3rem }
+    .cash-ledger { grid-template-columns: repeat(4,minmax(0,1fr)) }
+    .cash-ledger div { padding: 1.55rem }
+    .cash-ledger dd { font-size: clamp(1.15rem,1.7vw,1.48rem) }
+    .cash-ledger div+div { border-left: 1px solid #cbdfe0 }
+}

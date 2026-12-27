@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132f42">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'; worker-src 'none'">
+  <link rel="icon" href="/rt04/lambang.svg" type="image/svg+xml">
+  <link rel="preload" href="/rt04/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/rt04/lingkungan.css">
+  <link rel="stylesheet" href="/rt04/demo.css">
+  <title>Demo Portal RT 04 · Bagas Maulana</title>
+  <script src="/rt04/data.js" defer></script>
+  <script src="/rt04/demo.js" defer></script>
+</head>
+<body class="portal overview">
+  <a class="skip" href="#utama">Ke isi utama</a>
+  <div class="demo-info">
+    <div class="wrap">
+      <a href="/#project-rt04" aria-label="Kembali ke portofolio Bagas Maulana">← Portofolio</a>
+      <strong>Demo<span> · Data fiktif</span></strong>
+      <button type="button" data-act="reset">Ulangi demo</button>
+    </div>
+  </div>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="#beranda">
+        <img src="/rt04/lambang.svg" alt="" width="52" height="52">
+        <span>RT 04 / RW 01<small>Perumahan Asri</small></span>
+      </a>
+      <nav id="menu" class="main-links" aria-label="Navigasi portal"></nav>
+      <div class="roles" role="group" aria-label="Pilih peran demo">
+        <button data-role="warga" type="button" aria-pressed="true">Warga</button>
+        <button data-role="pengurus" type="button" aria-pressed="false">Pengurus</button>
+      </div>
+      <button class="menu-trigger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu" data-act="menu">
+        <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="utama" class="wrap" tabindex="-1">
+    <noscript>Aktifkan JavaScript untuk mencoba simulasi Portal RT 04.</noscript>
+  </main>
+  <footer><div class="wrap"><p>Demo Portal RT 04 · Semua data fiktif</p><p>Perubahan hanya berlaku di tab ini.</p></div></footer>
+  <dialog id="pop" aria-labelledby="judul-dialog"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
