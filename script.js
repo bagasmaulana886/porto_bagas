@@ -2,10 +2,10 @@ const PROJECT_DETAILS = {
   "kostin": {
     "category": "Pemesanan dan pengelolaan kos",
     "title": "KostIn",
-    "description": "KostIn menghubungkan katalog kamar dengan denah, kontrak sewa, dan catatan keuangan pemilik. Penghuni bisa memantau tagihan, melaporkan kerusakan, dan meminta perpanjangan sewa.",
-    "solution": "Pesanan yang disetujui mengubah status kamar dan membuat tagihan pertama. Pembayaran masuk ke laporan setelah pemilik memeriksa buktinya. Coba kirim bukti contoh sebagai penghuni, lalu ganti peran ke pemilik untuk memverifikasinya. Semua data demo bersifat fiktif.",
+    "description": "Pelanggan bisa memilih unit depan atau belakang, melihat ukuran dan galeri foto, lalu menyiapkan pesan WhatsApp tanpa membuat akun. Admin mengelola penghuni, masa sewa, dan pembayaran.",
+    "solution": "Coba buka Demo admin, lalu tambahkan penghuni fiktif. Unit akan hilang dari katalog dan jadwal tagihan dibuat otomatis. Pembayaran yang dicatat muncul di laporan keuangan. Simulasi terpisah dari data asli dan tidak mengirim pesan atau menerima dokumen.",
     "tech": ["Laravel 12", "Blade", "SQLite", "JavaScript", "PWA", "Dompdf"],
-    "liveUrl": "https://kostin-bagas.vercel.app/"
+    "liveUrl": "https://kostin-demo-bagas.vercel.app/"
   },
   "rt04": {
     "category": "Administrasi warga",
