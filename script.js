@@ -21,7 +21,7 @@ const PROJECT_DETAILS = {
     "Tailwind CSS",
     "Alpine.js"
   ],
-  "repoUrl": "https://github.com/bagasmaulana886/manajer-mahasiswa",
+
   "liveUrl": "https://manajer-mahasiswa-bagas.vercel.app/demo.html"
 },
   "amikom-event": {
@@ -36,7 +36,7 @@ const PROJECT_DETAILS = {
       "HTML/CSS",
       "SQL"
     ],
-    "repoUrl": "https://github.com/bagasmaulana886/24.12.3172_AmikomEvent",
+
     "liveUrl": "https://amikom-event-hub-inky.vercel.app"
   },
   "sembakoku": {
@@ -52,7 +52,7 @@ const PROJECT_DETAILS = {
       "CSS",
       "SQL"
     ],
-    "repoUrl": "https://github.com/bagasmaulana886/sembakoku",
+
     "liveUrl": "https://sembakoku.vercel.app/demo"
   },
   "sawitnusa": {
@@ -67,8 +67,8 @@ const PROJECT_DETAILS = {
       "CSS",
       "JavaScript"
     ],
-    "repoUrl": "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
-    "repoLabel": "Lihat di Figma",
+    "figmaUrl": "https://www.figma.com/design/2NRzlAMEbGJSdR7y1bDzP0",
+
     "liveUrl": "sawitnusa.html"
   },
   "nadisehat": {
@@ -83,7 +83,7 @@ const PROJECT_DETAILS = {
       "SVG Charts",
       "LocalStorage"
     ],
-    "repoUrl": "https://github.com/bagasmaulana886/nadisehat",
+
     "liveUrl": "https://nadisehat.vercel.app"
   },
   "kalis-donuts": {
@@ -97,7 +97,7 @@ const PROJECT_DETAILS = {
       "SQLite",
       "JavaScript"
     ],
-    "repoUrl": "https://github.com/bagasmaulana886/kalis-donuts",
+
     "liveUrl": "https://kalis-donuts.vercel.app"
   },
   "wfh-auto-group": {
@@ -111,7 +111,7 @@ const PROJECT_DETAILS = {
       "SQLite",
       "JavaScript"
     ],
-    "repoUrl": "https://github.com/bagasmaulana886/wfh-auto-group",
+
     "liveUrl": "https://wfh-auto-group.vercel.app"
   },
   "sawitnusa-laravel": {
@@ -126,7 +126,7 @@ const PROJECT_DETAILS = {
       "PostgreSQL"
     ],
     "liveUrl": "https://sawitnusa-bagas.vercel.app/demo",
-    "repoUrl": "https://github.com/bagasmaulana886/sawitnusa"
+
   }
 };
 
@@ -269,15 +269,11 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    const modalRepoBtn = document.getElementById("modalRepoBtn");
-    if (modalRepoBtn) {
-      if (data.repoUrl) {
-        modalRepoBtn.href = data.repoUrl;
-        modalRepoBtn.textContent = data.repoLabel || "Lihat di GitHub";
-        modalRepoBtn.hidden = false;
-      } else {
-        modalRepoBtn.hidden = true;
-      }
+    const figmaBtn = document.getElementById("modalFigmaBtn");
+    if (figmaBtn) {
+      figmaBtn.hidden = !data.figmaUrl;
+      if (data.figmaUrl) figmaBtn.href = data.figmaUrl;
+      else figmaBtn.removeAttribute("href");
     }
 
     if (modalContactBtn) {
