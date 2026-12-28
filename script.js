@@ -1,4 +1,12 @@
 const PROJECT_DETAILS = {
+  "kostin": {
+    "category": "Pemesanan dan pengelolaan kos",
+    "title": "KostIn",
+    "description": "KostIn menghubungkan katalog kamar dengan denah, kontrak sewa, dan catatan keuangan pemilik. Penghuni bisa memantau tagihan, melaporkan kerusakan, dan meminta perpanjangan sewa.",
+    "solution": "Pesanan yang disetujui mengubah status kamar dan membuat tagihan pertama. Pembayaran masuk ke laporan setelah pemilik memeriksa buktinya. Coba kirim bukti contoh sebagai penghuni, lalu ganti peran ke pemilik untuk memverifikasinya. Semua data demo bersifat fiktif.",
+    "tech": ["Laravel 12", "Blade", "SQLite", "JavaScript", "PWA", "Dompdf"],
+    "liveUrl": "undefined/"
+  },
   "rt04": {
     "category": "Administrasi warga",
     "title": "Portal RT 04",
