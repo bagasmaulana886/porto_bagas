@@ -5,7 +5,7 @@ const PROJECT_DETAILS = {
     "description": "Pelanggan bisa memilih unit depan atau belakang, melihat ukuran dan menggeser foto dalam galeri layar penuh, lalu menyiapkan pesan WhatsApp tanpa membuat akun. Admin mengelola penghuni, masa sewa, dan pembayaran.",
     "solution": "Coba buka Demo admin, lalu tambahkan penghuni fiktif. Unit akan hilang dari katalog dan jadwal tagihan dibuat otomatis. Pembayaran yang dicatat muncul di laporan keuangan. Simulasi terpisah dari data asli dan tidak mengirim pesan atau menerima dokumen.",
     "tech": ["Laravel 12", "Blade", "SQLite", "JavaScript", "PWA", "Dompdf"],
-    "liveUrl": "https://kostin-demo-bagas.vercel.app/"
+    "liveUrl": "https://kontrakanku-demo.vercel.app/"
   },
   "rt04": {
     "category": "Administrasi warga",
